@@ -1,7 +1,7 @@
-From 59c488ddb7feef78f95ef59cc01f31e873ca2c69 Mon Sep 17 00:00:00 2001
+From 2225e53308458963dc7610a168dcd09369fdd382 Mon Sep 17 00:00:00 2001
 From: OwnSample <ownsample@tutanota.com>
 Date: Sat, 14 Mar 2026 15:52:39 +0100
-Subject: [PATCH 5/9] feat: enable nerd font
+Subject: [PATCH 05/10] feat: enable nerd font
 
 ---
  init.lua | 2 +-
@@ -21,5 +21,5 @@ index bd1964e..37be514 100644
  -- [[ Setting options ]]
  -- See `:help vim.o`
 -- 
-2.54.0
+2.56.1
 

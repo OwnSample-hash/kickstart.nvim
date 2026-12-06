@@ -1,7 +1,7 @@
-From 934ae7e8f785492bddea101867395b61ac2d8ff7 Mon Sep 17 00:00:00 2001
+From 8503bb314c9270d108a0f877cd4e14d61ec3b8e2 Mon Sep 17 00:00:00 2001
 From: OwnSample <ownsample@tutanota.com>
 Date: Sun, 15 Mar 2026 09:04:59 +0100
-Subject: [PATCH 7/9] feat: enable c cpp format on save
+Subject: [PATCH 07/10] feat: enable c cpp format on save
 
 ---
  init.lua | 2 +-
@@ -21,5 +21,5 @@ index 37fdba4..07c96a3 100644
            return nil
          else
 -- 
-2.54.0
+2.56.1
 

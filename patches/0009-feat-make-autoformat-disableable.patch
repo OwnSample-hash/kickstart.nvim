@@ -1,7 +1,7 @@
-From eef94970a5ed29efab7ce8a0fc223ed419d2aa30 Mon Sep 17 00:00:00 2001
+From 9cfb5edf185da3a16c7e49ef6e95366f4f849ce9 Mon Sep 17 00:00:00 2001
 From: OwnSample <ownsample@tutanota.com>
 Date: Sat, 18 Apr 2026 10:55:32 +0200
-Subject: [PATCH 9/9] feat: make autoformat disableable
+Subject: [PATCH 09/10] feat: make autoformat disableable
 
 ---
  init.lua                    |  1 +
@@ -136,5 +136,5 @@ index 6f28327..85f6742 100644
 +
  return {}
 -- 
-2.54.0
+2.56.1
 

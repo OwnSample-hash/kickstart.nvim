@@ -1,7 +1,7 @@
-From 73e9ecf3ef7d8bd6d35d120bccfbbf9548e30daf Mon Sep 17 00:00:00 2001
+From 1084555a29dd96c19865edf51c2c8079b6ec9a53 Mon Sep 17 00:00:00 2001
 From: OwnSample <ownsample@tutanota.com>
 Date: Fri, 13 Mar 2026 15:54:00 +0100
-Subject: [PATCH 2/9] feat: custom plugins
+Subject: [PATCH 02/10] feat: custom plugins
 
 ---
  lua/custom/plugins/init.lua | 171 ++++++++++++++++++++++++++++++++++--
@@ -341,5 +341,5 @@ index 0000000..6f28327
 +
 +return {}
 -- 
-2.54.0
+2.56.1
 
