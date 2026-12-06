@@ -1,7 +1,7 @@
-From 8bb84dacdba1a4fd7b1d8cae3aec24612aca5786 Mon Sep 17 00:00:00 2001
+From a5a8efbf3384100994865dda5535c7536e2a851b Mon Sep 17 00:00:00 2001
 From: OwnSample <ownsample@tutanota.com>
 Date: Sat, 14 Mar 2026 11:43:35 +0100
-Subject: [PATCH 3/9] feat: enable custom plugins
+Subject: [PATCH 03/10] feat: enable custom plugins
 
 ---
  init.lua | 2 +-
@@ -21,5 +21,5 @@ index b56ce29..e6a3c32 100644
    -- For additional information with loading, sourcing and examples see `:help lazy.nvim-🔌-plugin-spec`
    -- Or use telescope!
 -- 
-2.54.0
+2.56.1
 

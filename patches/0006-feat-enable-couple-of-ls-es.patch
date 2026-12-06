@@ -1,7 +1,7 @@
-From caa7e1818a319c68e6e679a228888ab5c3d63811 Mon Sep 17 00:00:00 2001
+From 905a8f8eecaa2653841ac01e3d31f4945dcb7d9a Mon Sep 17 00:00:00 2001
 From: OwnSample <ownsample@tutanota.com>
 Date: Sun, 15 Mar 2026 08:49:29 +0100
-Subject: [PATCH 6/9] feat: enable couple of ls-es
+Subject: [PATCH 06/10] feat: enable couple of ls-es
 
 ---
  init.lua | 4 ++--
@@ -24,5 +24,5 @@ index 37be514..37fdba4 100644
          --
          -- Some languages (like typescript) have entire language plugins that can be useful:
 -- 
-2.54.0
+2.56.1
 

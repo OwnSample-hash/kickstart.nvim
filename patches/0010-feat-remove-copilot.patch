@@ -1,0 +1,24 @@
+From 9bac81cf1f855b768ceb0c17584595720014abcf Mon Sep 17 00:00:00 2001
+From: OwnSample <ownsample@tutanota.com>
+Date: Sun, 6 Dec 2026 15:05:35 +0100
+Subject: [PATCH 10/10] feat: remove copilot
+
+---
+ lua/custom/plugins/init.lua | 1 -
+ 1 file changed, 1 deletion(-)
+
+diff --git a/lua/custom/plugins/init.lua b/lua/custom/plugins/init.lua
+index 7d29c69..dd71ce7 100644
+--- a/lua/custom/plugins/init.lua
++++ b/lua/custom/plugins/init.lua
+@@ -124,7 +124,6 @@ return {
+       { '<leader>dc', "<cmd>lua require('dapui').close()<cr>", desc = '[D]apui [c]lose' },
+     },
+   },
+-  { 'github/copilot.vim' },
+   {
+     'RaafatTurki/hex.nvim',
+     lazy = false,
+-- 
+2.56.1
+
